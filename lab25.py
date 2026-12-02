@@ -53,4 +53,5 @@ print("\n--- Adjusted Arrays ---")
 print("After adding", offset, ":", adjusted_addition)
 print("After multiplying by", multiplier, ":", adjusted_multiplication)
 
-print("=" * 50)
+print("=" * 50) 
+
